@@ -1,0 +1,23 @@
+#!/usr/bin/env python3
+"""Create a tar.gz backup of ~/.ielts/ (excluding regenerable directories)."""
+
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(REPO_ROOT))
+
+from lib.backup import create_backup  # noqa: E402
+
+
+def main() -> int:
+    archive = create_backup()
+    print(f"✅ Backup written: {archive}")
+    print(f"   Size: {archive.stat().st_size / 1024:.1f} KB")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

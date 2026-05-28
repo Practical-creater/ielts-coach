@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "description": "Controlled vocabulary of error tags used across all IELTS skills. The dashboard heatmap is keyed on these tags, so the set is fixed at this version. New tags require bumping schema_version and migrating old data.",
+  "subjects": {
+    "writing": {
+      "tr:partial-answer": {
+        "label": "Didn't answer all parts of the question",
+        "example": "Prompt asks 'discuss both views and give your opinion' — essay only discusses one view."
+      },
+      "tr:off-topic": {
+        "label": "Drifted off the prompt's scope",
+        "example": "Prompt about online education; essay spent 80 words on smartphone addiction."
+      },
+      "tr:underdeveloped": {
+        "label": "Argument stated but not supported with example/explanation",
+        "example": "'Technology makes people lazy.' — no follow-up sentence."
+      },
+      "tr:position-unclear": {
+        "label": "Stance shifts mid-essay or is never stated",
+        "example": "Intro says 'agree', body sounds neutral, conclusion says 'disagree'."
+      },
+      "tr:copy-prompt": {
+        "label": "Lifted prompt wording verbatim into intro",
+        "example": "First sentence is identical to the task statement."
+      },
+      "cc:weak-paragraphing": {
+        "label": "Multiple ideas crammed into one paragraph",
+        "example": "Body paragraph 1 covers three unrelated arguments."
+      },
+      "cc:mechanical-connector": {
+        "label": "Connectors used too often or unnaturally",
+        "example": "Every sentence starts with 'Moreover/Furthermore/However'."
+      },
+      "cc:weak-referencing": {
+        "label": "Pronouns or 'this/that' lack a clear antecedent",
+        "example": "'This is a serious problem.' — what is 'this'?"
+      },
+      "cc:no-progression": {
+        "label": "Paragraphs read like a list, not a developing argument",
+        "example": "Two body paragraphs both make the same point."
+      },
+      "lr:repetition": {
+        "label": "Same word used 3+ times where a synonym would work",
+        "example": "'important' used 5 times in 250 words."
+      },
+      "lr:collocation": {
+        "label": "Word choice technically valid but unnatural",
+        "example": "'do a decision' instead of 'make a decision'."
+      },
+      "lr:register-mismatch": {
+        "label": "Informal or spoken expression in academic writing",
+        "example": "'gonna', 'a lot of stuff', 'kind of'."
+      },
+      "lr:spelling": {
+        "label": "Spelling error",
+        "example": "'goverment', 'enviroment', 'recieve'."
+      },
+      "lr:wrong-word": {
+        "label": "Used a wrong-sense word (false friend / near-miss)",
+        "example": "'effect' vs 'affect', 'economical' vs 'economic'."
+      },
+      "gra:tense": {
+        "label": "Tense inconsistency or wrong tense for the context",
+        "example": "Past narrative slips into present mid-paragraph."
+      },
+      "gra:article": {
+        "label": "Missing or wrong article (a/an/the)",
+        "example": "'I went to university' vs 'I went to the university'."
+      },
+      "gra:subject-verb": {
+        "label": "Subject–verb agreement error",
+        "example": "'The number of students are increasing.'"
+      },
+      "gra:fragment": {
+        "label": "Sentence fragment or run-on",
+        "example": "'Because technology is everywhere.' standing alone."
+      },
+      "gra:simple-only": {
+        "label": "Essay contains only simple sentences — no complex structures",
+        "example": "30 sentences, all SVO, no clauses."
+      },
+      "gra:word-form": {
+        "label": "Wrong part-of-speech form",
+        "example": "'economical growth' instead of 'economic growth'."
+      }
+    },
+    "reading": {
+      "tfng:false-vs-ng": {
+        "label": "Confused FALSE with NOT GIVEN (or vice versa)",
+        "example": "Picked FALSE because passage didn't confirm, but no contradiction was stated."
+      },
+      "tfng:overgeneralization": {
+        "label": "Treated 'all/always/never' as if equivalent to 'most/often'",
+        "example": "Statement says 'all', passage says 'many' — should be FALSE."
+      },
+      "matching:wrong-paragraph": {
+        "label": "Located info to wrong paragraph",
+        "example": "Answer was in §3, picked §5 because of a shared keyword."
+      },
+      "matching:keyword-trap": {
+        "label": "Matched on surface keyword, not meaning",
+        "example": "Question and distractor share 'innovation', answer is in a different paragraph."
+      },
+      "mcq:distractor-not-eliminated": {
+        "label": "Picked a plausible but wrong option",
+        "example": "Two options sound right; didn't apply elimination."
+      },
+      "synonym-missed": {
+        "label": "Failed to recognize a paraphrase between question and passage",
+        "example": "Question: 'significant', Passage: 'substantial' — didn't connect."
+      },
+      "completion:word-limit": {
+        "label": "Answer exceeded the stated word limit",
+        "example": "'NO MORE THAN TWO WORDS' — answered with three."
+      },
+      "completion:form-error": {
+        "label": "Right concept, wrong grammatical form copied from passage",
+        "example": "Wrote 'innovating' when slot required 'innovation'."
+      }
+    },
+    "listening": {
+      "lst:number-misheard": {
+        "label": "Misheard a digit, date, or quantity",
+        "example": "Heard 'fifteen' as 'fifty', '13th' as '30th'."
+      },
+      "lst:spelling": {
+        "label": "Heard the word correctly but spelled it wrong",
+        "example": "Heard 'accommodation', wrote 'acommodation'."
+      },
+      "lst:synonym-missed": {
+        "label": "Speaker paraphrased the question keyword; didn't catch it",
+        "example": "Question: 'cost', audio: 'fee' — kept waiting for 'cost'."
+      },
+      "lst:signal-word-missed": {
+        "label": "Missed a turn-signal (however, actually, in fact) and stuck with the prior answer",
+        "example": "Speaker corrects themselves; you wrote the first number."
+      },
+      "lst:distractor-trapped": {
+        "label": "Picked a number/option the speaker mentioned and then rejected",
+        "example": "Speaker said 'I thought 4pm, but actually 5pm' — you wrote 4pm."
+      },
+      "lst:map-orientation": {
+        "label": "Lost orientation on a map/plan question",
+        "example": "Mixed up 'left' and 'right' relative to entrance direction."
+      },
+      "lst:plural-singular": {
+        "label": "Missed singular/plural inflection",
+        "example": "Heard 'books', wrote 'book'."
+      },
+      "lst:capitalization": {
+        "label": "Failed to capitalize a proper noun",
+        "example": "'main street' instead of 'Main Street'."
+      }
+    },
+    "speaking": {
+      "spk:long-pause": {
+        "label": "Pause exceeded ~3 seconds without a filler",
+        "example": "Silence while thinking of the next word."
+      },
+      "spk:filler-overuse": {
+        "label": "Too many 'um', 'like', 'you know'",
+        "example": "More than 2 fillers per sentence on average."
+      },
+      "spk:short-answer": {
+        "label": "Part 2 answer under 90 seconds, or Part 3 under 2 full sentences",
+        "example": "Stopped after one short paragraph in Part 2."
+      },
+      "spk:topic-drift": {
+        "label": "Answered a different question than the one asked",
+        "example": "Asked about a city, ended up describing a friend."
+      },
+      "spk:basic-vocab": {
+        "label": "Stayed on B1-level words where a higher-register synonym was natural",
+        "example": "'very good' instead of 'remarkable' / 'outstanding'."
+      },
+      "spk:grammar-error": {
+        "label": "Recurring grammar slip caught on review",
+        "example": "Dropped 3rd-person -s repeatedly."
+      },
+      "spk:no-detail": {
+        "label": "Generic answer with no specific name/place/time",
+        "example": "'I went to a city and it was nice.'"
+      }
+    }
+  }
+}

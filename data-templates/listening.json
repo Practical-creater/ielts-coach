@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "session_id": "listening-20260528-001",
+  "date": "2026-05-28",
+  "title": "Cambridge 18 Test 1",
+  "section": "Section 2",
+  "total_questions": 10,
+  "correct_count": 7,
+  "wrong_questions": [
+    {
+      "qid": "Q14",
+      "question_type": "FormCompletion",
+      "user_answer": "fifty",
+      "correct_answer": "fifteen",
+      "error_tag": "lst:number-misheard"
+    },
+    {
+      "qid": "Q17",
+      "question_type": "Matching",
+      "user_answer": "B",
+      "correct_answer": "C",
+      "error_tag": "lst:signal-word-missed"
+    },
+    {
+      "qid": "Q19",
+      "question_type": "PlanMapDiagram",
+      "user_answer": "library",
+      "correct_answer": "Main Library",
+      "error_tag": "lst:capitalization"
+    }
+  ],
+  "error_types": {
+    "lst:number-misheard": 1,
+    "lst:signal-word-missed": 1,
+    "lst:capitalization": 1
+  },
+  "estimated_band": 6.0
+}

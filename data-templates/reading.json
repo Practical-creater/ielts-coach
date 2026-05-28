@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "session_id": "reading-20260528-001",
+  "date": "2026-05-28",
+  "passage_title": "Cambridge 17 Test 2 Passage 1 — The Lost City",
+  "module": "Academic",
+  "total_questions": 13,
+  "correct_count": 9,
+  "wrong_questions": [
+    {
+      "qid": "Q3",
+      "question_type": "TFNG",
+      "user_answer": "FALSE",
+      "correct_answer": "NOT GIVEN",
+      "error_tag": "tfng:false-vs-ng"
+    },
+    {
+      "qid": "Q7",
+      "question_type": "MatchingHeadings",
+      "user_answer": "v",
+      "correct_answer": "iii",
+      "error_tag": "matching:keyword-trap"
+    }
+  ],
+  "synonyms_extracted": [
+    {"source": "significant", "target": "substantial", "context": "Q3 — a substantial portion of..."},
+    {"source": "decline", "target": "deteriorate", "context": "Q5 — conditions deteriorated rapidly"}
+  ],
+  "error_types": {
+    "tfng:false-vs-ng": 1,
+    "matching:keyword-trap": 1,
+    "synonym-missed": 2
+  },
+  "estimated_band": 6.5
+}

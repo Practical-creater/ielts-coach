@@ -1,0 +1,21 @@
+#!/usr/bin/env python3
+"""Print the one-line IELTS status. Mirror of `/ielts status`.
+
+The actual logic lives in lib/status.py — this is just a PATH-friendly entry
+point so users can run `ielts-status` in any shell.
+"""
+
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+# Resolve the repo root from this file (bin/ielts-status → <repo>) so we can
+# import the lib package without installation.
+REPO_ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(REPO_ROOT))
+
+from lib.status import main  # noqa: E402
+
+if __name__ == "__main__":
+    main()
