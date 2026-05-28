@@ -15,7 +15,6 @@
 
 适合谁：
 - 距离考试 1-3 个月、想用数据驱动备考的人
-- Claude Pro / Max 用户（免费用户可以把 SKILL.md 当 prompt 用，但用不上自动归档）
 - 偏好命令行 + 文件的人
 
 不适合谁：
@@ -421,7 +420,6 @@ ielts-coach/
 
 ## 限制和已知风险
 
-- **Pro / Max only**：Claude Skills 当前只对 Pro / Max 开放。免费用户可以把 `skills/*/SKILL.md` 的内容当 prompt 直接喂给 Claude，但用不上自动归档 / dashboard。
 - **Vite dev server 暴露 ~/.ielts 给浏览器**：仅 `127.0.0.1` 监听，且 dashboard 是单用户工具，风险可控。
 - **生产构建无 fs 访问**：`npm run build` 出来的静态文件没法读本地文件 — 想部署成真 web 服务需要加后端，本项目不带。
 - **AI 评分偏高约 0.5 分**：实际考试可能比 AI 评分低 0.5。建议同时用 2-3 个工具交叉验证（UpScore.ai / LexiBot / Engnovate）。
@@ -432,4 +430,4 @@ ielts-coach/
 
 ## License
 
-MIT. 数据是你的。
+MIT. 
